@@ -1,0 +1,29 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+}
+
+.profile, .post-box {
+  margin: 15px;
+}
+
+textarea {
+  width: 300px;
+  height: 60px;
+}
+
+.post {
+  background: white;
+  padding: 10px;
+  margin: 10px auto;
+  width: 350px;
+  border-radius: 5px;
+}
+
+button {
+  margin: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}

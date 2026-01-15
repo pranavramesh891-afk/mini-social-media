@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Social Media</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- App Container -->
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Mini Social Media</h1>
+      <p class="tagline">Connect • Share • Express</p>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="profile">
+      <h2>Create Profile</h2>
+      <input 
+        type="text" 
+        id="username" 
+        placeholder="Enter your name"
+      >
+      <button onclick="setUser()">Create Profile</button>
+      <p id="welcomeText"></p>
+    </section>
+
+    <!-- Create Post Section -->
+    <section class="post-box">
+      <h2>Create Post</h2>
+      <textarea 
+        id="postText" 
+        placeholder="What's on your mind?"
+      ></textarea>
+      <button onclick="createPost()">Post</button>
+    </section>
+
+    <!-- Feed Section -->
+    <section class="feed-section">
+      <h2>Feed</h2>
+      <div id="feed"></div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
